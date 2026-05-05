@@ -1,46 +1,95 @@
+"use client";
+
+import Image from "next/image";
+import { Search } from "lucide-react";
+
 export default function Navbar() {
   return (
-    <div className="w-full shadow-md">
+    <div className="w-full">
 
-      {/* 🔥 Top Bar */}
-      <div className="bg-gray-100 text-sm flex justify-between items-center px-6 py-2">
-        <p className="text-gray-600 font-medium">
-          Shaukat Khanum Memorial Trust
-        </p>
+      {/* 🔝 TOP BAR */}
+      <div className="flex items-center justify-between px-6 py-3 bg-gray-100">
 
-        <button className="bg-red-600 text-white px-4 py-1.5 rounded-md text-xs font-semibold hover:bg-red-700 transition shadow">
-          Donate Now
-        </button>
+        {/* LOGO */}
+        <div className="flex items-center gap-3">
+          <Image
+            src="/logo.png" // apna logo path yahan do
+            alt="logo"
+            width={50}
+            height={50}
+          />
+          <div>
+            <h1 className="text-lg font-semibold">
+              Shaukat Khanum Memorial Trust
+            </h1>
+            <p className="text-sm text-gray-600">
+              شوکت خانم میموریل ٹرسٹ
+            </p>
+          </div>
+        </div>
+
+        {/* RIGHT SIDE */}
+        <div className="flex items-center gap-4">
+
+          <a href="#" className="text-sm hover:text-red-600">
+            Contact Us
+          </a>
+          <a href="#" className="text-sm hover:text-red-600">
+            Lab Services
+          </a>
+
+          {/* DONATE BUTTON */}
+          <button className="bg-red-600 text-white px-4 py-1 rounded-md hover:bg-red-700">
+            Donate Now
+          </button>
+
+          {/* SOCIAL ICONS (simple placeholders) */}
+          <div className="flex gap-2 text-gray-600">
+            <span>f</span>
+            <span>x</span>
+            <span>▶</span>
+            <span>📸</span>
+          </div>
+
+          {/* SEARCH */}
+          <div className="flex items-center border rounded overflow-hidden">
+            <input
+              type="text"
+              placeholder="Search..."
+              className="px-2 py-1 outline-none"
+            />
+            <button className="bg-red-600 text-white px-3 py-2">
+              <Search size={16} />
+            </button>
+          </div>
+
+        </div>
       </div>
 
-      {/* 🔥 Main Navbar */}
-      <div className="bg-white text-gray-800 flex justify-between items-center px-6 py-4">
+      {/* 🔴 MENU BAR */}
+      <div className="bg-red-600 text-white flex justify-center">
 
-        {/* Logo */}
-        <h1 className="text-2xl font-bold text-red-600 tracking-wide">
-          SKMCH
-        </h1>
+        <div className="flex w-full max-w-6xl">
 
-        {/* Menu */}
-        <ul className="flex gap-8 font-medium">
-          <li className="hover:text-red-600 cursor-pointer transition">
-            About Us
-          </li>
-          <li className="hover:text-red-600 cursor-pointer transition">
-            Patients
-          </li>
-          <li className="hover:text-red-600 cursor-pointer transition">
-            Services
-          </li>
-          <li className="hover:text-red-600 cursor-pointer transition">
-            Donate
-          </li>
-        </ul>
+          {[
+            "About Us",
+            "Patient & Families",
+            "Our Network",
+            "Healthcare Professionals & Researchers",
+            "Donors",
+            "Join Us",
+          ].map((item, i) => (
+            <div
+              key={i}
+              className="flex-1 text-center py-3 border-r border-red-400 hover:bg-red-700 cursor-pointer"
+            >
+              {item} ▾
+            </div>
+          ))}
 
+        </div>
       </div>
 
-      {/* 🔴 Bottom Border Accent */}
-      <div className="h-[3px] bg-red-600 w-full"></div>
     </div>
   );
 }
