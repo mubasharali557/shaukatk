@@ -1,28 +1,27 @@
 import Image from "next/image";
 import { FaFacebookF, FaTwitter, FaInstagram, FaYoutube } from "react-icons/fa";
-
 export default function Footer() {
   return (
     <div className="font-sans">
-      
+
       {/* 🔴 NEWSLETTER */}
-      <div className="bg-gradient-to-r from-red-600 to-red-500 text-white py-6 shadow-md">
+      <div className="bg-gradient-to-r from-red-600 to-red-500 text-white py-5">
         <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
           
-          <div>
-            <h3 className="font-bold text-xl">
+          <div className="text-center md:text-left">
+            <h3 className="font-semibold text-lg">
               Subscribe To Our Newsletter
             </h3>
-            <p className="text-sm opacity-90">
-              Get our emails to stay in the know
+            <p className="text-xs opacity-90">
+              Get updates & latest news
             </p>
           </div>
 
           <div className="flex flex-col md:flex-row gap-2 w-full md:w-auto">
-            <input className="px-3 py-2 rounded-md text-black focus:outline-none focus:ring-2 focus:ring-white" placeholder="Name" />
-            <input className="px-3 py-2 rounded-md text-black focus:outline-none focus:ring-2 focus:ring-white" placeholder="Email" />
-            <input className="px-3 py-2 rounded-md text-black focus:outline-none focus:ring-2 focus:ring-white" placeholder="Phone" />
-            <button className="bg-white text-red-600 px-5 py-2 rounded-md font-semibold hover:bg-gray-100 transition">
+            <input className="h-10 px-3 rounded-md text-black w-full md:w-auto focus:outline-none" placeholder="Name" />
+            <input className="h-10 px-3 rounded-md text-black w-full md:w-auto focus:outline-none" placeholder="Email" />
+            <input className="h-10 px-3 rounded-md text-black w-full md:w-auto focus:outline-none" placeholder="Phone" />
+            <button className="h-10 bg-white text-red-600 px-5 rounded-md font-medium hover:bg-gray-100 transition">
               Subscribe
             </button>
           </div>
@@ -30,25 +29,21 @@ export default function Footer() {
       </div>
 
       {/* ⚪ MAIN FOOTER */}
-      <div className="bg-gray-100 py-12">
+      <div className="bg-gray-100 py-10">
         <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-4 gap-8">
           
           {/* LOGO */}
-          <div>
-            <Image src="/person1.jpg" alt="logo" width={180} height={60} />
-
-            <div className="mt-5 space-y-3">
-              <Image src="/person1.jpg" alt="award" width={100} height={100} />
-              <Image src="/person1.jpg" alt="award" width={120} height={100} />
-            </div>
+          <div className="flex flex-col items-start gap-3">
+            <Image src="/Sk1.jpg" alt="award" width={90} height={90} />
+            <Image src="/Sk2.jpg" alt="award" width={110} height={90} />
           </div>
 
           {/* LINKS */}
           <div>
-            <h4 className="font-semibold text-gray-800 mb-4 border-b pb-2">
+            <h4 className="font-semibold text-gray-800 mb-3 border-b pb-1 text-sm">
               Patients & Families
             </h4>
-            <ul className="space-y-2 text-sm text-gray-600">
+            <ul className="space-y-1 text-sm text-gray-600">
               {[
                 "Schedule an Appointment",
                 "View Your Lab Results",
@@ -63,10 +58,10 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-gray-800 mb-4 border-b pb-2">
+            <h4 className="font-semibold text-gray-800 mb-3 border-b pb-1 text-sm">
               Donate
             </h4>
-            <ul className="space-y-2 text-sm text-gray-600">
+            <ul className="space-y-1 text-sm text-gray-600">
               {[
                 "Volunteer",
                 "Student Ambassador",
@@ -83,20 +78,20 @@ export default function Footer() {
 
           {/* CONTACT */}
           <div>
-            <h4 className="font-semibold text-gray-800 mb-4 border-b pb-2">
+            <h4 className="font-semibold text-gray-800 mb-3 border-b pb-1 text-sm">
               Contact Us
             </h4>
 
-            <ul className="space-y-2 text-sm text-gray-600 mb-4">
+            <ul className="space-y-1 text-sm text-gray-600 mb-3">
               <li className="hover:text-red-600 cursor-pointer">Feedback</li>
               <li className="hover:text-red-600 cursor-pointer">Notices & Tenders</li>
             </ul>
 
             {/* MAP */}
-            <div className="rounded-lg overflow-hidden shadow-md border">
+            <div className="rounded-md overflow-hidden border">
               <iframe
                 src="https://maps.google.com/maps?q=Shaukat%20Khanum%20Lahore&t=&z=13&ie=UTF8&iwloc=&output=embed"
-                className="w-full h-[140px]"
+                className="w-full h-[120px]"
               ></iframe>
             </div>
           </div>
@@ -104,20 +99,20 @@ export default function Footer() {
       </div>
 
       {/* ⚪ INFO BAR */}
-      <div className="border-t bg-white py-4">
-        <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600">
+      <div className="border-t bg-white py-3">
+        <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600 gap-2">
           
-          <div className="flex flex-wrap gap-4">
-            <span className="hover:text-red-600">📞 +92 42 3590 5000</span>
-            <span className="hover:text-red-600">📞 0800 11555</span>
-            <span className="hover:text-red-600">💰 +92 300 0666 363</span>
+          <div className="flex flex-wrap gap-3 text-xs md:text-sm">
+            <span className="hover:text-red-600 cursor-pointer">📞 +92 42 3590 5000</span>
+            <span className="hover:text-red-600 cursor-pointer">📞 0800 11555</span>
+            <span className="hover:text-red-600 cursor-pointer">💰 +92 300 0666 363</span>
           </div>
 
           {/* SOCIAL */}
-          <div className="flex gap-3 mt-3 md:mt-0">
+          <div className="flex gap-2">
             {[FaFacebookF, FaTwitter, FaInstagram, FaYoutube].map((Icon, i) => (
               <div key={i} className="bg-gray-200 p-2 rounded-full hover:bg-red-600 hover:text-white cursor-pointer transition">
-                <Icon size={14} />
+                <Icon size={12} />
               </div>
             ))}
           </div>
@@ -125,7 +120,7 @@ export default function Footer() {
       </div>
 
       {/* ⚫ COPYRIGHT */}
-      <div className="bg-black text-white text-center text-sm py-3 tracking-wide">
+      <div className="bg-black text-white text-center text-xs py-2 tracking-wide">
         © All Rights Reserved By{" "}
         <span className="text-red-500 font-semibold">
           Shaukat Khanum Memorial Trust

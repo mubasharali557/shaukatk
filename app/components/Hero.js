@@ -190,7 +190,7 @@ You can also schedule a Home Sample Collection through the Shaukat Khanum App or
             >
               <SwiperSlide>
                 <Image
-                  src="/person1.jpg"
+                  src="/K.jpg"
                   alt="hospital"
                   width={600}
                   height={400}
@@ -200,7 +200,7 @@ You can also schedule a Home Sample Collection through the Shaukat Khanum App or
 
               <SwiperSlide>
                 <Image
-                  src="/person1.jpg"
+                  src="/K.jpg"
                   alt="hospital"
                   width={600}
                   height={400}
